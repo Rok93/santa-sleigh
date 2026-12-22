@@ -1,0 +1,7 @@
+{
+  "name": "santa-sleigh",
+  "version": "0.1.0",
+  "description": "Rudolph pulls Santa's sleigh beside the working spinner, faster as more tokens stream (fork of taxi-horse)",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
