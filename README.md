@@ -17,6 +17,16 @@ Claude Code에서 입력하세요. Run in Claude Code:
 /plugin install santa-sleigh@santa-sleigh
 ```
 
+## 캐릭터 고르기 / Pick a character
+
+`/config`에서 `Character` 항목을 바꾸면 바로 적용됩니다. Change `Character` in `/config`; it applies right away.
+
+| 값 / Value | 캐릭터 / Character |
+| --- | --- |
+| `santa` (기본 / default) | 루돌프가 끄는 산타 썰매 / Rudolph pulling Santa's sleigh |
+| `horse` | 택시미터기 말 (taxi-horse 원본) / the plain taxi-meter horse |
+| `cat-mouse` | 치즈를 든 쥐를 쫓다가 덮치고 놓치는 고양이 / a cat that chases, pounces on and misses a mouse carrying off the cheese |
+
 ## 참고 / Notes
 
 - 터미널에서만 표시됩니다. Terminal only.

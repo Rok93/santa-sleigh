@@ -8,7 +8,10 @@ const WRITE_EVERY_CHARS = 40
 
 const tokens = atom({ plugin: 'santa-sleigh', key: 'tokens' } as const, 0)
 
-export const register: Register = (on) => {
+export const register: Register = (on, options) => {
+  // Set in /config; a change there reloads this module with the new value.
+  const character = typeof options.character === 'string' ? options.character : 'santa'
+
   on('turn.step', async function* ($, e, next) {
     const stream = next(e)
     let pending = 0
@@ -33,7 +36,7 @@ export const register: Register = (on) => {
     const total = await read($, tokens)
     return (
       <Box flexDirection="row">
-        <Client key="santa-sleigh" module="./sleigh.tsx" props={{ tokens: total }} />
+        <Client key="santa-sleigh" module="./sleigh.tsx" props={{ tokens: total, character }} />
         {line}
       </Box>
     )
