@@ -27,6 +27,10 @@ Claude Code에서 입력하세요. Run in Claude Code:
 | `horse` | 택시미터기 말 (taxi-horse 원본) / the plain taxi-meter horse |
 | `cat-mouse` | 치즈를 든 쥐를 쫓다가 덮치고 놓치는 고양이 / a cat that chases, pounces on and misses a mouse carrying off the cheese |
 
+`cat-mouse`:
+
+![A cat chasing a mouse beside the spinner](assets/demo-cat-mouse.gif)
+
 ## 참고 / Notes
 
 - 터미널에서만 표시됩니다. Terminal only.
