@@ -1,6 +1,6 @@
 {
   "name": "santa-sleigh",
-  "version": "0.3.2",
+  "version": "0.4.2",
   "description": "Rudolph pulls Santa's sleigh (or another character you pick) beside the working spinner, faster as more tokens stream (fork of taxi-horse)",
   "license": "MIT",
   "types": "./types/index.d.ts",
@@ -8,12 +8,14 @@
     "character": {
       "type": "string",
       "title": "Character",
-      "description": "Who runs beside the spinner: santa (Rudolph pulling Santa's sleigh), horse (the plain taxi-meter horse) or cat-mouse (a cat chasing a mouse).",
+      "description": "Who runs beside the spinner: santa (Rudolph pulling Santa's sleigh), horse (the plain taxi-meter horse), cat-mouse (a cat chasing a mouse) banana-crew (three little yellow fellows chasing a banana) or nion (your own frames, installed with scripts/set_custom.py).",
       "default": "santa",
       "options": [
         "santa",
         "horse",
-        "cat-mouse"
+        "cat-mouse",
+        "banana-crew",
+        "nion"
       ]
     }
   }

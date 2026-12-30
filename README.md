@@ -26,6 +26,8 @@ Claude Code에서 입력하세요. Run in Claude Code:
 | `santa` (기본 / default) | 루돌프가 끄는 산타 썰매 / Rudolph pulling Santa's sleigh |
 | `horse` | 택시미터기 말 (taxi-horse 원본) / the plain taxi-meter horse |
 | `cat-mouse` | 치즈를 든 쥐를 쫓다가 덮치고 놓치는 고양이 / a cat that chases, pounces on and misses a mouse carrying off the cheese |
+| `banana-crew` | 바나나를 쫓다가 연쇄 추돌해 도미노처럼 쓰러지는 노란 꼬마 셋 / three little yellow fellows who chase a banana, pile into each other and topple like dominoes |
+| `nion` | 직접 만든 프레임. `python3 scripts/set_custom.py frames.json`으로 넣습니다 / your own frames, installed with `python3 scripts/set_custom.py frames.json` |
 
 `cat-mouse`:
 
