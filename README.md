@@ -33,6 +33,28 @@ Claude Code에서 입력하세요. Run in Claude Code:
 
 ![A cat chasing a mouse beside the spinner](assets/demo-cat-mouse.gif)
 
+`nion` (직접 만든 프레임 / your own frames):
+
+프레임 JSON을 만들어 넣으면 `nion`이 그 그림으로 달립니다. 넣기 전에는 기본 캐릭터가 나옵니다.
+Make a frames JSON and install it; `nion` then runs your drawing. Until then it shows the default character.
+
+```
+python3 scripts/set_custom.py frames.json
+```
+
+JSON은 프레임 > 행 > `[색, 점자 문자열]` 구간의 목록입니다. 색은 `#RRGGBB` 또는 `null`(빈 칸)이고, 모든 프레임의 행 수와 칸 수가 같아야 합니다. 아래는 2칸 x 1행짜리 2프레임 예시입니다.
+The JSON is a list of frames > rows > `[color, braille text]` segments. A color is `#RRGGBB` or `null` (blank cells), and every frame needs the same rows and cells. A two-frame example, 2 cells x 1 row:
+
+```json
+[
+  [[["#FFC107", "⣿"], [null, "⠀"]]],
+  [[[null, "⠀"], ["#FFC107", "⣿"]]]
+]
+```
+
+그리는 스크립트는 `scripts/banana_crew.py`를 참고하세요. 넣은 뒤에는 `.claude-plugin/plugin.json`의 `version`을 올리고 플러그인을 갱신해야 적용됩니다.
+See `scripts/banana_crew.py` for a drawing script. After installing, bump `version` in `.claude-plugin/plugin.json` and update the plugin to apply.
+
 ## 참고 / Notes
 
 - 터미널에서만 표시됩니다. Terminal only.
